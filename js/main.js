@@ -30,5 +30,17 @@ document.addEventListener("DOMContentLoaded", function(event) {
 		  });
 	}
 
-	
 });
+
+/* show/hide kofi iframe */
+function showHtmlDiv() {
+  var htmlShow = document.getElementById("kofi-div");
+  if (htmlShow.style.visibility === "hidden") {
+	htmlShow.style.opacity = "1";
+	htmlShow.style.visibility = "visible";
+  } else {
+	htmlShow.style.opacity = "0";
+	htmlShow.style.visibility = "hidden";
+  }
+}
+	

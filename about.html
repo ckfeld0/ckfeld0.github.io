@@ -3,7 +3,7 @@
 	<head>
 		<!-- Required meta tags -->
 		<meta charset="utf-8">
-		<meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+		<meta name="viewport" content="height=device-height, width=device-width, initial-scale=1, minimum-scale=1, maximum-scale=1, user-scalable=no, shrink-to-fit=no, target-densitydpi=device-dpi">
 		<meta http-equiv="Content-Language" content="en-us">
 		<meta http-equiv="Content-Type" content="text/html; charset=utf-8">
 		
@@ -47,15 +47,15 @@
 	<body>
 		<div class="container">
 			<div class="subcontainer">
-				<div>
+				<div class="grid-parent grid-vertical">
 				
 					<!-- Navigation header -->
-					<header>
-						<nav role="navigation">
-							<div class="navMain-mobile">
+					<div id="nav-div" class="grid-fixed">
+						<header>
+							<nav role="navigation">
 								<div class="aside">
 									<div class="nav">
-										<ul>
+										<ul class="nav-ul">
 											<li>
 												<a href="/" style="background:none;padding:0;">
 													<div class="divlogo">
@@ -90,9 +90,9 @@
 												<div class="sb-show"><a href="contact">Contact</a></div>
 											</li>
 											<li>
-												<div class="sb-show"><a id="menu-news" href="https://ckfeldauthor.substack.com" target="_blank" rel="noopener noreferrer nofollow">Newsletter</a></div>
+												<div class="sb-show"><a id="nav-option-news" href="https://ckfeldauthor.substack.com" target="_blank" rel="noopener noreferrer nofollow">Newsletter</a></div>
 											</li>
-											<li>
+											<li class="collapse-li">
 												<a class="collapse-btn no-des" style="flex-grow: 1;" data-resize-btn>
 													<div class="sb-hide">
 														<p class="ogtext"> << </p>
@@ -107,24 +107,28 @@
 										</ul>
 									</div>
 								</div>
-							</div>
-						</nav>
-					</header>
+							</nav>
+						</header>
+					</div>
 					
 					<!-- Main -->
-					<main>
-						<div class="genMain">
-							The About page.
-						</div>
-					</main>
+					<div id="main-div" class="grid-flex">
+						<main>
+							<div class="genMain">
+								The About page.
+							</div>
+						</main>
+					</div>
 					
 					<!-- Footer -->
-					<footer id="footer">
-						<div class="footerdiv">
-							© Copyright C.K. Feld. All Rights Reserved.
-							<a href="privacy-policy">Privacy Policy</a>
-						</div>
-					</footer>
+					<div id="footer-div" class="grid-fixed">
+						<footer>
+							<div class="footerdiv">
+								© Copyright C.K. Feld. All Rights Reserved.
+								<a href="privacy-policy">Privacy Policy</a>
+							</div>
+						</footer>
+					</div>
 					
 				</div>
 			</div>
