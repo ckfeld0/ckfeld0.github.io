@@ -866,6 +866,10 @@ a {
 	.newsdiv p {
 		margin-bottom: 20px;
 	}
+	.socials {
+		width: 38px;
+		height: 38px;
+	}
 	#substack-iframe {
 		min-width: auto;
 		transform: scale(1);
