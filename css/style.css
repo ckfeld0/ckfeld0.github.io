@@ -762,12 +762,12 @@ a {
 }
 .authordiv {
 	padding-bottom: 10px;
-	padding-left: 20px;
-	padding-right: 20px;
+	padding-left: 25px;
+	padding-right: 25px;
 }
 .newsdiv {
-	padding-left: 20px;
-	padding-right: 20px; /* (bottom padding in viewport section) */
+	padding-left: 25px;
+	padding-right: 25px; /* (bottom padding in viewport section) */
 	border-bottom: 1px solid grey;
 }
 
@@ -856,6 +856,10 @@ a {
 	}
 }
 @media (min-width:1601px)  {
+	.authordiv, .newsdiv {
+		padding-left: 30px;
+		padding-right: 30px;
+	}
 	.newsdiv {
 		padding-bottom: 13px;
 	}
