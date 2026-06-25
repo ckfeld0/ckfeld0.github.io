@@ -490,9 +490,9 @@ a {
 	#author-div {
 		max-width: 400px;
 	}
-	#author-div br {
+/*	#author-div br {
 		display: none;
-	}
+	}*/
 }
 
 /* resize images with screen width */
@@ -788,7 +788,7 @@ a {
 	display: flex;
 	justify-content: space-evenly;
 	padding: 5px 20px;
-	max-width: 400px;
+	max-width: 300px; /*400px*/
 	margin: auto auto;
 }
 .socials {
@@ -957,6 +957,9 @@ a {
 	}
 	.socialsdiv, .patreondiv {
 		max-width: 100%;
+	}
+	.socialsrow {
+		max-width: 350px; /*400px*/
 	}
 	.socials {
 		width: 45px;
